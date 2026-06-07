@@ -1,0 +1,62 @@
+[
+  {
+    "ID": "e15fda82-0f23-457a-b3a3-5b6ce674afeb",
+    "Type": "Placement",
+    "Message": "Visa Inc. hiring",
+    "Timestamp": "2026-06-07 03:36:46"
+  },
+  {
+    "ID": "15c17656-8b89-4e1e-980c-db417958a556",
+    "Type": "Placement",
+    "Message": "Amazon.com Inc. hiring",
+    "Timestamp": "2026-06-07 00:05:16"
+  },
+  {
+    "ID": "fbc202fa-4c88-482a-8a03-b0cd325da0e4",
+    "Type": "Placement",
+    "Message": "PayPal Holdings Inc. hiring",
+    "Timestamp": "2026-06-06 19:07:31"
+  },
+  {
+    "ID": "b5aab785-0a45-485c-93af-518b69ebb812",
+    "Type": "Placement",
+    "Message": "PayPal Holdings Inc. hiring",
+    "Timestamp": "2026-06-06 15:06:31"
+  },
+  {
+    "ID": "61aaedc5-d06c-49d2-bee9-7b24eadd807b",
+    "Type": "Result",
+    "Message": "mid-sem",
+    "Timestamp": "2026-06-07 06:33:31"
+  },
+  {
+    "ID": "51983f3b-792b-4e38-9bd5-e91e78fc9b24",
+    "Type": "Result",
+    "Message": "project-review",
+    "Timestamp": "2026-06-07 05:36:01"
+  },
+  {
+    "ID": "8f6f0af5-5024-48f3-b95b-7252aa6b602d",
+    "Type": "Result",
+    "Message": "mid-sem",
+    "Timestamp": "2026-06-07 04:37:46"
+  },
+  {
+    "ID": "208359d0-f7ba-4b84-9af6-3be7449f30fa",
+    "Type": "Result",
+    "Message": "mid-sem",
+    "Timestamp": "2026-06-07 03:06:16"
+  },
+  {
+    "ID": "8ecc43cc-a79b-47ac-a02b-74ce6e5a739e",
+    "Type": "Result",
+    "Message": "mid-sem",
+    "Timestamp": "2026-06-06 22:04:46"
+  },
+  {
+    "ID": "25e00cc8-68ce-4a7f-8eb4-4bba693db3c1",
+    "Type": "Result",
+    "Message": "internal",
+    "Timestamp": "2026-06-06 21:04:01"
+  }
+]
